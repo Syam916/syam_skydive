@@ -45,7 +45,7 @@
     "publish": {
       "provider": "github",
       "owner": "AryaBandhu",
-      "repo": "syam",
+      "repo": "jiwa",
       "releaseType": "release"
     },
     "mac": {
@@ -148,11 +148,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AryaBandhu/syam.git"
+    "url": "git+https://github.com/AryaBandhu/jiwa.git"
   },
-  "homepage": "https://github.com/AryaBandhu/syam",
+  "homepage": "https://github.com/AryaBandhu/jiwa",
   "bugs": {
-    "url": "https://github.com/AryaBandhu/syam/issues"
+    "url": "https://github.com/AryaBandhu/jiwa/issues"
   },
   "engines": {
     "node": ">=22.13.0"
