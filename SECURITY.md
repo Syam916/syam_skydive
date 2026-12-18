@@ -4,7 +4,7 @@ Syam can see your screen and control your mouse and keyboard, so we take securit
 
 ## Reporting a problem
 
-If you find a security issue, please **do not open a public issue**. Send us a direct message on Instagram ([@aru_code](https://www.instagram.com/aru_code/) or [@yashudeveloper](https://www.instagram.com/yashudeveloper/)) with the steps to reproduce it. We will reply as soon as we can and credit you in the release notes if you'd like.
+If you find a security issue, please **do not open a public issue**. Report it privately through the repository's GitHub Security tab, with the steps to reproduce it. We will reply as soon as we can and credit you in the release notes if you'd like.
 
 ## How Syam protects you
 
