@@ -8,8 +8,8 @@
 
 Control your desktop in **Hindi, English or Hinglish**. Ask Syam to open an app, type a note or scroll through a page while you keep your hands free.
 
-[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Setup.exe)
-[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Mac-AppleSilicon.dmg)
+[![Download for Windows](https://img.shields.io/badge/Download-Windows-2563eb?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Windows-Setup.exe)
+[![Download for Mac](https://img.shields.io/badge/Download-Mac%20(Apple%20silicon)-111111?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Mac-AppleSilicon.dmg)
 
 <img src="media/syam-demo.gif" width="1000" alt="Syam responds to Notepad kholo, then types Kal 10 baje team meeting hai into a new note." />
 
@@ -21,11 +21,11 @@ Control your desktop in **Hindi, English or Hinglish**. Ask Syam to open an app,
 
 | Platform | File | Notes |
 | --- | --- | --- |
-| **Windows 10/11** (64-bit) | [Syam-Windows-Setup.exe](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Setup.exe) | Installer. Adds Syam to the Start menu. |
-| **Windows** (portable) | [Syam-Windows-Portable.zip](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Windows-Portable.zip) | Unzip anywhere and run `Syam.exe`. No install. |
-| **macOS** (Apple silicon) | [Syam-Mac-AppleSilicon.dmg](https://github.com/AryaBandhu/jiwa/releases/latest/download/Jiwa-Mac-AppleSilicon.dmg) | Open the disk image and drag Syam to Applications. |
+| **Windows 10/11** (64-bit) | [Syam-Windows-Setup.exe](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Windows-Setup.exe) | Installer. Adds Syam to the Start menu. |
+| **Windows** (portable) | [Syam-Windows-Portable.zip](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Windows-Portable.zip) | Unzip anywhere and run `Syam.exe`. No install. |
+| **macOS** (Apple silicon) | [Syam-Mac-AppleSilicon.dmg](https://github.com/Syam916/syam_skydive/releases/latest/download/Syam-Mac-AppleSilicon.dmg) | Open the disk image and drag Syam to Applications. |
 
-All versions are on the [Releases page](https://github.com/AryaBandhu/jiwa/releases).
+All versions are on the [Releases page](https://github.com/Syam916/syam_skydive/releases).
 
 ### Updates in v0.6.0
 
@@ -96,8 +96,8 @@ In hands-free mode Syam uploads and sends as soon as you ask, so name the recipi
 You need [Node.js 22.13+](https://nodejs.org) and Git.
 
 ```bash
-git clone https://github.com/AryaBandhu/jiwa.git syam
-cd syam
+git clone https://github.com/Syam916/syam_skydive.git
+cd syam_skydive
 npm ci
 npm start            # run Syam in development
 npm test             # run the tests

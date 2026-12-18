@@ -44,8 +44,8 @@
     "npmRebuild": false,
     "publish": {
       "provider": "github",
-      "owner": "AryaBandhu",
-      "repo": "jiwa",
+      "owner": "Syam916",
+      "repo": "syam_skydive",
       "releaseType": "release"
     },
     "mac": {
@@ -148,11 +148,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AryaBandhu/jiwa.git"
+    "url": "git+https://github.com/Syam916/syam_skydive.git"
   },
-  "homepage": "https://github.com/AryaBandhu/jiwa",
+  "homepage": "https://github.com/Syam916/syam_skydive",
   "bugs": {
-    "url": "https://github.com/AryaBandhu/jiwa/issues"
+    "url": "https://github.com/Syam916/syam_skydive/issues"
   },
   "engines": {
     "node": ">=22.13.0"
