@@ -237,7 +237,7 @@ function start(adapter) {
     minWidth: Math.min(920, width),
     minHeight: Math.min(600, height),
     show: false,
-    backgroundColor: "#090c16",
+    backgroundColor: "#0a100c",
     autoHideMenuBar: true,
     title: name,
     icon: path.join(__dirname, "../assets/syam.png"),
@@ -582,6 +582,7 @@ function start(adapter) {
       name = next;
       fs.writeFileSync(namePath, name);
       setName(name);
+      adapter.renamed?.(name);
       if (!w.isDestroyed()) w.setTitle(name);
       // The running listener still hears the old name. Restart it.
       if (listener) {

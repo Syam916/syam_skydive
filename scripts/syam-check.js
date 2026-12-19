@@ -67,18 +67,7 @@ async function until(fn) {
   await js("document.querySelector('[data-start]').click()");
   assert(await js("document.querySelector('dialog').open"));
   await js("document.getElementById('cancel').click()");
-  for (const theme of ["light", "dark"]) {
-    await js("document.querySelector('[data-theme=" + theme + "]').click()");
-    await delay(450);
-    assert.equal(
-      await js("matchMedia('(prefers-color-scheme: dark)').matches"),
-      theme === "dark",
-    );
-    fs.writeFileSync(
-      "Syam-" + theme + ".png",
-      (await hub.webContents.capturePage()).toPNG(),
-    );
-  }
+  fs.writeFileSync("Syam.png", (await hub.webContents.capturePage()).toPNG());
   await js("pilot.send('wake','local')");
   mock.stdout.write("READY\nHEARD hey ah roo\nHEARD open notepad\n");
   await until(() => routed.length === 1);

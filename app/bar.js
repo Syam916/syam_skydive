@@ -88,7 +88,11 @@ function refresh() {
   input.placeholder =
     !$("sheet").hidden && $("sheet").dataset.kind === "reply"
       ? tr("Ask a follow-up…")
-      : hint || tr("Ask Opensky…");
+      : hint || tr("Ask Opensky…").replace("Syam", prefs?.name || "Syam");
+  input.setAttribute(
+    "aria-label",
+    tr("Ask Opensky").replace("Syam", prefs?.name || "Syam"),
+  );
   $("words").hidden = idle || (mode === "listening" && !said);
   $("words").textContent = said;
   $("rec").hidden = !recording;

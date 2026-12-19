@@ -2,30 +2,18 @@
   box-sizing: border-box;
 }
 :root {
-  color-scheme: light;
-  --bg: #fff;
-  --rail: #f6f6f7;
-  --ink: #191a1e;
-  --muted: #64666e;
-  --line: #e5e5e7;
-  --hover: #e9e9ec;
-  --accent: #1866c1;
-  --good: #14805d;
-  --shadow: #1c25400e;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --bg: #191a1d;
-    --rail: #121315;
-    --ink: #f4f4f5;
-    --muted: #afb1b9;
-    --line: #33353b;
-    --hover: #2b2d32;
-    --accent: #90bdff;
-    --good: #77dabb;
-    --shadow: #0003;
-  }
+  /* Doomsday theme: smoky green, iron and brass */
+  color-scheme: dark;
+  --bg: #0a100c;
+  --rail: #050805;
+  --ink: #e8efe2;
+  --muted: #93a595;
+  --line: #22301f;
+  --hover: #17231a;
+  --accent: #7ccf5b;
+  --brass: #c9a24a;
+  --good: #a6d98a;
+  --shadow: #0006;
 }
 [hidden] {
   display: none !important;
@@ -34,7 +22,9 @@ body {
   margin: 0;
   height: 100vh;
   display: flex;
-  background: var(--bg);
+  background:
+    linear-gradient(90deg, #0a100cf7 0%, #0a100ccc 45%, #0a100cb8 100%),
+    url("doom-bg.jpg") right center / auto 100% no-repeat, var(--bg);
   color: var(--ink);
   font:
     14px "Segoe UI Variable",
@@ -81,7 +71,7 @@ aside {
   flex-direction: column;
   width: 216px;
   padding: 25px 15px 18px;
-  background: var(--rail);
+  background: #050805d9;
   border-right: 1px solid var(--line);
 }
 strong,
@@ -112,9 +102,10 @@ svg {
   stroke-linejoin: round;
   stroke-width: 1.7;
 }
-strong svg {
-  width: 27px;
-  height: 27px;
+strong img {
+  width: 30px;
+  height: 30px;
+  border-radius: 7px;
 }
 aside button {
   width: 100%;

@@ -30,6 +30,20 @@ if (waylandOnly && !wayland) {
 
 const fs = require("node:fs");
 const path = require("node:path");
+const assistantNames = require("./name");
+// The name saved in the dashboard (also the wake word). The bar shows it too.
+const assistantName = () => {
+  try {
+    const saved = assistantNames.clean(
+      fs.readFileSync(
+        path.join(app.getPath("userData"), "syam-name.txt"),
+        "utf8",
+      ),
+    );
+    if (assistantNames.valid(saved)) return saved;
+  } catch {}
+  return assistantNames.DEFAULT_NAME;
+};
 const { execFile } = require("node:child_process");
 const { promisify } = require("node:util");
 const { setTimeout: delay } = require("node:timers/promises");
@@ -602,6 +616,7 @@ function settings() {
     language: languageCode(config.language),
     languages: languageCatalog(),
     preferences: config.preferences || "",
+    name: assistantName(),
     slow: !!config.slow,
     reviewMode: reviewMode(),
     shareControls: config.shareControls === true,
@@ -2768,6 +2783,7 @@ else
                 await taskFiles.remember(selection.filePaths[0], guard.signal);
             }
           },
+          renamed: () => refreshSettings(),
           setAnalytics: (enabled) => metrics.toggle(enabled),
           dictating: () => metrics.send("voice_started", "local"),
           liveReplies: (enabled) => {
