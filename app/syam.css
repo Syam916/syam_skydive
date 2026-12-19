@@ -22,9 +22,7 @@ body {
   margin: 0;
   height: 100vh;
   display: flex;
-  background:
-    linear-gradient(90deg, #0a100cf7 0%, #0a100ccc 45%, #0a100cb8 100%),
-    url("doom-bg.jpg") right center / auto 100% no-repeat, var(--bg);
+  background: var(--bg);
   color: var(--ink);
   font:
     14px "Segoe UI Variable",
@@ -143,6 +141,10 @@ main {
   min-width: 0;
   display: flex;
   flex-direction: column;
+  /* The Doomsday picture fills everything right of the sidebar. */
+  background:
+    linear-gradient(#0a100cb8, #0a100c80 40%, #0a100cb0),
+    url("doom-bg.jpg") center 12% / cover no-repeat, var(--bg);
 }
 header,
 footer {
