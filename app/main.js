@@ -44,6 +44,7 @@ const assistantName = () => {
   } catch {}
   return assistantNames.DEFAULT_NAME;
 };
+require("./realtime").useName(assistantName);
 const { execFile } = require("node:child_process");
 const { promisify } = require("node:util");
 const { setTimeout: delay } = require("node:timers/promises");
